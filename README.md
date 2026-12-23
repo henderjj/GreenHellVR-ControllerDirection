@@ -13,7 +13,7 @@ Tested with game version 2.6.0 (Steam build 27281824) and MelonLoader 0.7.3 (x64
 ## Installation
 
 1. Install MelonLoader 0.7.3 (x64) into the game folder.
-2. Put `ControllerDirection.dll` in the game's `Mods` folder. See [Building](#building) to compile it.
+2. Download `ControllerDirection.dll` from the [Releases page](https://github.com/henderjj/GreenHellVR-ControllerDirection/releases) and put it in the game's `Mods` folder. You can also [build it yourself](#building).
 3. In the game, set movement to walking rather than teleport.
 
 To uninstall, delete `Mods\ControllerDirection.dll`. The mod changes nothing on disk except its own settings.
