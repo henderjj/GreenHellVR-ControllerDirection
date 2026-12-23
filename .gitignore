@@ -1,0 +1,10 @@
+# Build output
+bin/
+obj/
+.vs/
+*.user
+
+# Never commit game, MelonLoader or built DLLs
+*.dll
+*.zip
+*.pdb
